@@ -1,0 +1,1 @@
+import{b8 as p,b9 as n,ba as o}from"./index-ALiAplVT.js";const c="You",u=(s,a)=>{if(!s||typeof s!="object")return null;const r=s,e=p(r.transcript);return!n(r.requestId)||!e?null:{requestId:n(r.requestId),live:r.live===!0,version:o(r.version)??0,transcript:{...e,lines:e.lines.map(t=>a&&t.speaker===c?{...t,speaker:a}:t)}}};export{c as M,u as p};

@@ -1,0 +1,1 @@
+let o=0,t=0;function l(){o===0&&(t=window.scrollY,document.body.style.position="fixed",document.body.style.top=`-${t}px`,document.body.style.width="100%"),o+=1}function d(){o=Math.max(0,o-1),o===0&&(document.body.style.position="",document.body.style.top="",document.body.style.width="",window.scrollTo(0,t))}export{l,d as u};
