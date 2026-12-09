@@ -59,7 +59,25 @@
       }
     }(window.location))
   </script>
-  <script type="module" crossorigin src="/assets/index-ALiAplVT.js"></script>
+  <script>
+    // On the new tab, what's typed before the app has loaded (⌘T, then a site straight away) is
+    // kept here for its search box to start with, instead of being lost.
+    (function () {
+      if (!/\/new-tab\/?$/.test(location.pathname)) return;
+      var typed = '';
+      var onKey = function (event) {
+        if (event.metaKey || event.ctrlKey || event.altKey) return;
+        if (event.key.length === 1) typed += event.key;
+        else if (event.key === 'Backspace') typed = typed.slice(0, -1);
+      };
+      document.addEventListener('keydown', onKey, true);
+      window.__dreamerEarlyKeys = function () {
+        document.removeEventListener('keydown', onKey, true);
+        return typed;
+      };
+    })();
+  </script>
+  <script type="module" crossorigin src="/assets/index-PgLcmgCE.js"></script>
   <link rel="stylesheet" crossorigin href="/assets/index-DeXKEc4y.css">
 <link rel="manifest" href="/manifest.webmanifest"></head>
 

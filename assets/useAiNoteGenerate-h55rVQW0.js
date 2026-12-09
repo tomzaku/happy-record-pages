@@ -1,1 +1,0 @@
-import{u as s}from"./useCurrentAccount-BRZS-XMK.js";import{B as n,C as a}from"./index-ALiAplVT.js";const m=()=>{const{isPro:e}=s();return{isPro:e,generate:async(t,r)=>{const{blocks:o}=await n({prompt:t,options:r});return a(o)}}};export{m as u};
