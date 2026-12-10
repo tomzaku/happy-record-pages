@@ -1,1 +1,0 @@
-import{ba as p,bb as n,bc as c}from"./index-gnKYbMXT.js";const o="You",u=(s,a)=>{if(!s||typeof s!="object")return null;const r=s,e=p(r.transcript);return!n(r.requestId)||!e?null:{requestId:n(r.requestId),live:r.live===!0,version:c(r.version)??0,transcript:{...e,lines:e.lines.map(t=>a&&t.speaker===o?{...t,speaker:a}:t)}}};export{o as M,u as p};
