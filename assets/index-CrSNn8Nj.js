@@ -1,1 +1,0 @@
-import{j as a,c as r}from"./index-l5tu8nXf.js";const o="_input_1b6zc_2",c={input:o},p=t=>{const n=t.getFullYear(),s=String(t.getMonth()+1).padStart(2,"0"),e=String(t.getDate()).padStart(2,"0");return`${n}-${s}-${e}`},i=({value:t,onChange:n,className:s})=>a.jsx("input",{className:r(c.input,s),type:"date",value:t?p(new Date(t)):"",onChange:n});export{i as D,c as s};
