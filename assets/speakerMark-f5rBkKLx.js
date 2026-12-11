@@ -1,0 +1,1 @@
+import{S as n,s as p}from"./speakerColors-D-281yk1.js";const i=o=>{var a;const e=/^Speaker (\d+)(\?)?$/.exec(o),s=e?`Speaker ${e[1]}`:o,{color:r,dot:t}=n[p(s)];return{name:s,guess:!!(e!=null&&e[2]),initial:e?e[1]:((a=[...s][0])==null?void 0:a.toUpperCase())??"?",color:r,dot:t}};export{i as s};

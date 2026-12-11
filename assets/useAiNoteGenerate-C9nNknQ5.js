@@ -1,1 +1,0 @@
-import{u as s}from"./useCurrentAccount-Cq59zKas.js";import{q as n,r as a}from"./index-uuEFQWK2.js";const m=()=>{const{isPro:e}=s();return{isPro:e,generate:async(t,r)=>{const{blocks:o}=await n({prompt:t,options:r});return a(o)}}};export{m as u};

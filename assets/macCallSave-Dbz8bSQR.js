@@ -1,1 +1,0 @@
-import{aL as p,aM as n,aN as o}from"./index-uuEFQWK2.js";const c="You",u=(s,a)=>{if(!s||typeof s!="object")return null;const r=s,e=p(r.transcript);return!n(r.requestId)||!e?null:{requestId:n(r.requestId),live:r.live===!0,version:o(r.version)??0,transcript:{...e,lines:e.lines.map(t=>a&&t.speaker===c?{...t,speaker:a}:t)}}};export{c as M,u as p};

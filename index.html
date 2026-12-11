@@ -68,25 +68,62 @@
       }
     }(window.location))
   </script>
-  <script>
-    // On the new tab, what's typed before the app has loaded (⌘T, then a site straight away) is
-    // kept here for its search box to start with, instead of being lost.
-    (function () {
-      if (!/\/new-tab\/?$/.test(location.pathname)) return;
-      var typed = '';
-      var onKey = function (event) {
-        if (event.metaKey || event.ctrlKey || event.altKey) return;
-        if (event.key.length === 1) typed += event.key;
-        else if (event.key === 'Backspace') typed = typed.slice(0, -1);
-      };
-      document.addEventListener('keydown', onKey, true);
-      window.__dreamerEarlyKeys = function () {
-        document.removeEventListener('keydown', onKey, true);
-        return typed;
-      };
-    })();
-  </script>
-  <script type="module" crossorigin src="/assets/index-uuEFQWK2.js"></script>
+  <style>
+    /* The new tab's search box, drawn here so it can be typed into before the app has loaded;
+       the app's own box takes over with what's typed (earlyKeys.ts). Matches its look. */
+    #early-search[hidden] {
+      display: none !important;
+    }
+
+    #early-search {
+      position: fixed;
+      inset: 0;
+      z-index: 10000;
+      display: flex;
+      justify-content: center;
+      padding-top: 14vh;
+      background: rgba(0, 0, 0, 0.7);
+      font-family: 'Poppins', 'Be Vietnam Pro', -apple-system, system-ui, sans-serif;
+    }
+
+    #early-search .panel {
+      display: flex;
+      align-self: flex-start;
+      align-items: center;
+      gap: 12px;
+      box-sizing: border-box;
+      width: min(620px, calc(100vw - 44px));
+      padding: 16px 22px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 18px;
+      background: rgba(16, 16, 20, 0.9);
+      color: #fff;
+      font-size: 20px;
+    }
+
+    #early-search input {
+      flex: 1;
+      min-width: 0;
+      padding: 0;
+      border: 0;
+      outline: none;
+      background: transparent;
+      color: #fff;
+      font: inherit;
+    }
+
+    #early-search input::placeholder {
+      color: rgba(255, 255, 255, 0.45);
+    }
+
+    /* The new tab is dark: no white flash while it loads. */
+    html.new-tab-early,
+    html.new-tab-early body,
+    html.new-tab-early #app-initial-loader {
+      background: #0e0e12;
+    }
+  </style>
+  <script type="module" crossorigin src="/assets/index-tpnCo73I.js"></script>
   <link rel="stylesheet" crossorigin href="/assets/index-C3CsozT0.css">
 <link rel="manifest" href="/manifest.webmanifest"></head>
 
@@ -100,6 +137,54 @@
       </svg>
     </div>
   </div>
+  <div id="early-search" hidden>
+    <label class="panel">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+        aria-hidden="true">
+        <circle cx="11.5" cy="11.5" r="9.5" />
+        <path d="M18.5 18.5 22 22" stroke-linecap="round" />
+      </svg>
+      <input id="early-search-input" autocomplete="off" spellcheck="false" aria-label="Search"
+        placeholder="Search the web or your bookmarks" />
+    </label>
+  </div>
+  <script>
+    // On the new tab, a search box is up at once, before the app has loaded: ⌘T, then type. The
+    // app's box starts with what's typed here (earlyKeys.ts). With "Open with search" off, or on a
+    // phone, there's no box: what's typed is only kept, for the app's box if it opens.
+    (function () {
+      if (!/\/new-tab\/?$/.test(location.pathname)) return;
+      document.documentElement.classList.add('new-tab-early');
+      var openFirst = true;
+      try {
+        openFirst = JSON.parse(localStorage.getItem('new_tab_open_search_first')) !== false;
+      } catch (error) {}
+      var phone = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
+      if (openFirst && !phone) {
+        var box = document.getElementById('early-search');
+        var input = document.getElementById('early-search-input');
+        box.hidden = false;
+        input.focus();
+        window.__dreamerEarlyKeys = function () {
+          var typed = input.value;
+          box.remove();
+          return typed;
+        };
+        return;
+      }
+      var typed = '';
+      var onKey = function (event) {
+        if (event.metaKey || event.ctrlKey || event.altKey) return;
+        if (event.key.length === 1) typed += event.key;
+        else if (event.key === 'Backspace') typed = typed.slice(0, -1);
+      };
+      document.addEventListener('keydown', onKey, true);
+      window.__dreamerEarlyKeys = function () {
+        document.removeEventListener('keydown', onKey, true);
+        return typed;
+      };
+    })();
+  </script>
 </body>
 
 </html>
