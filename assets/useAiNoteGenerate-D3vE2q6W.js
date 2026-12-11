@@ -1,1 +1,0 @@
-import{u as s}from"./useCurrentAccount-BBfB6N7C.js";import{g as n}from"./aiNoteApi-D3ckWRm9.js";import{a}from"./editorJsNoteBlocks-BbHt9T5V.js";const g=()=>{const{isPro:e}=s();return{isPro:e,generate:async(t,r)=>{const{blocks:o}=await n({prompt:t,options:r});return a(o)}}};export{g as u};
