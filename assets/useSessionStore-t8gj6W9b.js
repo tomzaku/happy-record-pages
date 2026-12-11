@@ -1,0 +1,1 @@
+import{X as V}from"./index--2mrfwKU.js";const s=new Map;function f(e,o){if(!s.has(e)){const u=V(c=>({storedValue:o,setValue:t=>{c(i=>({storedValue:t instanceof Function?t(i.storedValue):t}))}}));s.set(e,u)}const r=s.get(e),{storedValue:n,setValue:a}=r();return[n,a]}export{f as u};
