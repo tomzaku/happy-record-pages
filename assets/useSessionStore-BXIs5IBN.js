@@ -1,1 +1,0 @@
-import{X as d}from"./index-CDHcP1gO.js";const o=new Map;function f(e,n){if(!o.has(e)){const i=d(V=>({storedValue:n,setValue:t=>{V(s=>{const r=t instanceof Function?t(s.storedValue):t;return Object.is(r,s.storedValue)?s:{storedValue:r}})}}));o.set(e,i)}const u=o.get(e),{storedValue:c,setValue:a}=u();return[c,a]}export{f as u};
