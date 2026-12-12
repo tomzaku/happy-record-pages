@@ -21,19 +21,8 @@
   <link rel="mask-icon" href="/assets/dreamer-DzqmVHhp.ico" color="#0b7dc2">
   <!-- Light page colour until the app sets the real one for the active theme (useSystemChromeTheme). -->
   <meta name="theme-color" content="#f4f6fb">
-  <!-- Only the weights the app uses (400–700, and 400 italic); loaded without holding up the first
-       paint: text shows in the system font for a moment, then swaps. -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    id="app-fonts"
-    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
-    rel="stylesheet" media="print" onload="this.media='all'" />
-  <noscript>
-    <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
-      rel="stylesheet" />
-  </noscript>
+  <!-- Shipped with the app (src/fonts.css), not from Google Fonts: from the service worker's cache
+       they're in before the first paint, so text doesn't show in the system font and then swap. -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <style>
     #app-initial-loader {
@@ -173,8 +162,8 @@
       background: #0e0e12;
     }
   </style>
-  <script type="module" crossorigin src="/assets/index-BIl5TPa3.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-DcAnojSn.css">
+  <script type="module" crossorigin src="/assets/index-BREAJ-45.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-CovGBv5p.css">
 <link rel="manifest" href="/manifest.webmanifest"></head>
 
 <body>
@@ -236,14 +225,8 @@
           box.classList.remove('font-wait');
         };
         setTimeout(show, 400);
-        var whenFont = function () {
-          if (document.fonts && document.fonts.load)
-            document.fonts.load('400 20px Poppins').then(show, show);
-          else show();
-        };
-        var fonts = document.getElementById('app-fonts');
-        if (fonts && fonts.media === 'all') whenFont();
-        else if (fonts) fonts.addEventListener('load', whenFont);
+        if (document.fonts && document.fonts.load)
+          document.fonts.load('400 20px Poppins').then(show, show);
         else show();
         window.__dreamerEarlyKeys = function () {
           return input.value;
