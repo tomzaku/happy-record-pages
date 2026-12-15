@@ -1,0 +1,1 @@
+import{f as o}from"./format-ud-3mNMr.js";const t="31ee6c6",n="2026-12-15T03:11:05.274Z";function i(){const e=new Date(n);return[t,e&&!Number.isNaN(e.getTime())?o(e,"d MMM yyyy, HH:mm"):void 0].filter(Boolean).join(" · ")}export{i as a};
