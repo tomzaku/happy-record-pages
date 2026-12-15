@@ -1,0 +1,1 @@
+import{f as t}from"./format-DyPHp7Ft.js";const e="831afe5",a="2026-12-15T10:06:29.383Z";function i(){const o=new Date(a);return[e,o&&!Number.isNaN(o.getTime())?t(o,"d MMM yyyy, HH:mm"):void 0].filter(Boolean).join(" · ")}export{i as a};
