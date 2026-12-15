@@ -1,0 +1,1 @@
+import{f as t}from"./format-BiutIN24.js";const a="31a7a66",e="2026-12-15T23:49:15.039Z";function i(){const o=new Date(e);return[a,o&&!Number.isNaN(o.getTime())?t(o,"d MMM yyyy, HH:mm"):void 0].filter(Boolean).join(" · ")}export{i as a};
