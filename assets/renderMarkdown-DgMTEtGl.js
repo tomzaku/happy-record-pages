@@ -1,0 +1,1 @@
+import{M as l}from"./markdownToBlocks-B9FZV8gP.js";const o=new l({html:!1,linkify:!0,breaks:!0}),d=o.renderer.rules.link_open??((e,r,n,a,t)=>t.renderToken(e,r,n));o.renderer.rules.link_open=(e,r,n,a,t)=>(e[r].attrSet("target","_blank"),e[r].attrSet("rel","noopener noreferrer"),d(e,r,n,a,t));const s=e=>o.render(e);export{s as r};
