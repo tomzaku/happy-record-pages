@@ -1,0 +1,1 @@
+import{j as o,b as r}from"./index-BTjK0Lu2.js";const a="_container_js8ww_1",c={container:a};function i({children:n,className:s,onClick:t}){return o.jsx("div",{onClick:t,className:r(c.container,s),children:n})}export{i as C};
