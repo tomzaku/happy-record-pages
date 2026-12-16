@@ -1,1 +1,0 @@
-import{f as t}from"./format-Bep1nRTC.js";const e="94ca7e5",a="2026-12-16T00:52:03.166Z";function i(){const o=new Date(a);return[e,o&&!Number.isNaN(o.getTime())?t(o,"d MMM yyyy, HH:mm"):void 0].filter(Boolean).join(" · ")}export{i as a};
