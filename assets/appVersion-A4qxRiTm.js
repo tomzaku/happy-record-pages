@@ -1,1 +1,0 @@
-import{f as o}from"./format-DnlVRS41.js";const t="deeea35",a="2026-12-16T00:20:53.057Z";function i(){const e=new Date(a);return[t,e&&!Number.isNaN(e.getTime())?o(e,"d MMM yyyy, HH:mm"):void 0].filter(Boolean).join(" · ")}export{i as a};
