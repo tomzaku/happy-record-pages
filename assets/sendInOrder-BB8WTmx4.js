@@ -1,0 +1,1 @@
+const n=new Map;let o=0;const r=(e,s,l)=>{const a=++o,t=n.get(e)??{tail:Promise.resolve(),latest:0};t.latest=a;const c=t.tail.catch(()=>{}).then(()=>t.latest===a?s():l);return t.tail=c,n.set(e,t),c},u=async e=>{var s;await((s=n.get(e))==null?void 0:s.tail.catch(()=>{}))};export{r as s,u as w};
