@@ -1,1 +1,0 @@
-import{j as l}from"./index-CcCjxA90.js";const a="_skeleton_1vm9k_1",r={skeleton:a},i=({width:s="100%",height:e=12,circle:o,radius:t,className:n})=>l.jsx("span",{className:[r.skeleton,n].filter(Boolean).join(" "),style:{width:s,height:e,borderRadius:o?"50%":t}});export{i as S};
