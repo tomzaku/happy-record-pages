@@ -1,0 +1,1 @@
+import{c as a}from"./createTaskUtil-BFZioaF7.js";import{s as c}from"./index-C3V_-rBo.js";const l=(e,t,s)=>a({selectedRecords:[],checklistText:e,weeklyHobbies:[],startedAt:c(new Date).toISOString(),selectedTime:"",selectedIcon:"material-symbols:checklist",selectedColor:"#607d8b",subTasks:[],tags:[],noEndDate:!1},t,s);export{l as c};
