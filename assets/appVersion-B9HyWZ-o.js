@@ -1,0 +1,1 @@
+import{f as t}from"./format-Cmi-A0Ra.js";const e="ca466c5",a="2026-12-16T01:31:57.329Z";function i(){const o=new Date(a);return[e,o&&!Number.isNaN(o.getTime())?t(o,"d MMM yyyy, HH:mm"):void 0].filter(Boolean).join(" · ")}export{i as a};
