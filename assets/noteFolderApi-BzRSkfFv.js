@@ -1,1 +1,0 @@
-import{r as t}from"./api-Oyv5VdZG.js";function r(){return t.get("/note-folders",{quiet:!0})}function n(e){return t.post("/note-folders",{folder:e},{quiet:!0})}function u(e){return t.delete(`/note-folders/${encodeURIComponent(e)}`,{quiet:!0})}export{r as f,u as r,n as s};
