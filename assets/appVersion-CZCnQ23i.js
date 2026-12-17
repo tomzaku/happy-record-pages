@@ -1,0 +1,1 @@
+import{f as t}from"./format-CHANviFF.js";const e="ff56a41",a="2026-12-17T00:04:08.763Z";function i(){const o=new Date(a);return[e,o&&!Number.isNaN(o.getTime())?t(o,"d MMM yyyy, HH:mm"):void 0].filter(Boolean).join(" · ")}export{i as a};
