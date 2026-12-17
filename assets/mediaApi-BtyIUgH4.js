@@ -1,0 +1,1 @@
+import{r as t}from"./api-zB5-lb7P.js";function u(e,n,o,r){return t.post("/media",{kind:e,mimeType:n,sizeBytes:o,...r?{usage:r}:{}},{quiet:!0})}function d(e){return t.get(`/media/${encodeURIComponent(e)}`,{quiet:!0})}function a(e){return t.delete(`/media/${encodeURIComponent(e)}`,{quiet:!0})}export{a as d,d as g,u as r};
