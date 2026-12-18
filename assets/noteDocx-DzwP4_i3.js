@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/html-DajM2tls.js","assets/index-BPmbeIYC.js"])))=>i.map(i=>d[i]);
-import{_ as o}from"./index-CxuVnEuC.js";import{N as n}from"./saveFile-VmHLTk4S.js";import"./markdownToBlocks-Daz7Baf8.js";const c=async(t,e)=>{const[{Document:r,Packer:_},{htmlToContent:i}]=await Promise.all([o(()=>import("./index-BPmbeIYC.js"),[]),o(()=>import("./html-DajM2tls.js"),__vite__mapDeps([0,1]))]);return _.toBlob(new r({title:t,sections:[{children:[...i(e,{stylesheet:n})]}]}))};export{c as noteDocx};
